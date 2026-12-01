@@ -489,7 +489,7 @@ def pilot_report(name, hits, misses, cands, gts, span):
     print(f"  false alarms in span: {len(fas)}" + (f" -> {[round(c.onset_s,3) for c in fas][:10]}" if fas else ""))
     print(f"  missed GT: {[lab for _, _, lab in misses] or 'none'}")
 
-```python
+
 def test_pilot_1011_word_initial():
     from src.detect_bursts import detect_bursts, load_audio
     rel = F_1011[0]

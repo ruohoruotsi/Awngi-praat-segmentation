@@ -168,6 +168,12 @@ stock-default run — per the "see how the initial algo does" directive.
 - Linear vs log-magnitude flux (start linear).
 - Final default parameters, calibrated only after the stock-default pilot
   report; document chosen values in the module docstring.
+  - Done (2026-11-25): stock-default pilot hit 11/30 on 1011 (floor 27/30).
+    Calibrated to k=2.5, min_gap_s=0.05, min_burst_ms=2.0 (band unchanged,
+    500–1500 Hz) plus two fixes: region duration now counts frame width
+    (5 ms), not hop, and the global threshold gained a 5x-median floor
+    (kills one-frame blips on stationary signals at the lower k). Result:
+    27/30 on 1011. See `docs/GROUNDTRUTH.md` "Pilot results".
 
 ## Risks
 
