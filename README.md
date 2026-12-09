@@ -1,4 +1,4 @@
-# Awngi Stop-Consonant Research
+6# Awngi Stop-Consonant Research
 
 ## Updated Plan 2026 Nov 7th
 - After discussing the initial version with M., we need to find a way to localize all burst 
@@ -17,6 +17,21 @@ pip install -r requirements.txt
 
 # 1) burst detection -> candidates CSV + proposal TextGrid
 python -m src.detect_bursts audio/1203_spm37_intervocalic.WAV --out out/
+```
+
+```
+12/4 SYNC MEETING AGENDA
+  - revisit software design
+  - Add new detect_vot.py
+  - Add new detect_closures.py
+  
+0) python run-all-files (writes TextGrid to be next to WAV file, adjacent/close-by)
+1) Run all FILES .... burst (write inital TextGrid) -- initial
+2) Run all FILES .... VOT (update TextGrid) -- initial
+3) Run all FILES .... Closure (update TextGrid) -- intervocalic
+4) Run all FILES .... burst (update TextGrid) --  intervocalic
+5) More grountruth, and manual evaluation of current performance
+
 ```
 
 
